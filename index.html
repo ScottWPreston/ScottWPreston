@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uncles of Justice - Bat Dad & Spider Dad</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        batnight: '#0f172a',
+                        spiderred: '#dc2626',
+                        toolsafety: '#ea580c',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .grunt-border {
+            border-image: linear-gradient(to right, #ea580c, #dc2626) 1;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+
+    <!-- Header / Navigation -->
+    <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <span class="text-2xl">🦇</span>
+                <span class="text-xl font-black tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-toolsafety to-spiderred">
+                    UNCLES OF JUSTICE
+                </span>
+                <span class="text-2xl">🕷️</span>
+            </div>
+            <nav class="flex gap-6 text-sm font-semibold tracking-wide text-slate-300">
+                <a href="#about" class="hover:text-toolsafety transition">The Uncles</a>
+                <a href="#services" class="hover:text-spiderred transition">Services & Barter</a>
+                <a href="#diagnostic" class="hover:text-toolsafety transition">Interactive Fixer</a>
+                <a href="#contact" class="hover:text-spiderred transition">Submit Ticket</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden py-20 px-4 border-b border-slate-900 bg-radial-gradient">
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <div class="inline-block px-3 py-1 bg-slate-900 border border-slate-800 rounded-full text-xs font-semibold text-slate-400 mb-6 tracking-widest uppercase">
+                A Scott W. Preston Original Universe
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6">
+                Fighting Crime. <br class="hidden sm:inline">
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-toolsafety via-yellow-500 to-spiderred">
+                    Fixing Tools.
+                </span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto mb-8">
+                If it’s broken, we’ll fix it. If it’s illegal, we’ll punch it. Usually at the same time. Operating out of an undisclosed basement workshop in Ohio.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#diagnostic" class="px-6 py-3 bg-toolsafety hover:bg-orange-600 text-white font-bold rounded-lg shadow-lg hover:shadow-orange-500/20 transition-all">
+                    🔧 Try the Dad-Diagnostic
+                </a>
+                <a href="#contact" class="px-6 py-3 bg-slate-900 hover:bg-slate-800 border border-slate-700 text-white font-bold rounded-lg transition">
+                    🚨 Summon the Uncles
+                </a>
+            </div>
+        </div>
+        <!-- Subtle background grid aesthetic -->
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#0f172a_1px,transparent_1px),linear-gradient(to_bottom,#0f172a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-40"></div>
+    </section>
+
+    <!-- The Uncles (About) -->
+    <section id="about" class="py-20 max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-16 tracking-tight">Meet the Command Crew</h2>
+        
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Uncle Bat Dad -->
+            <div class="bg-slate-900/50 border border-slate-800 hover:border-slate-700 rounded-2xl p-8 transition-all relative overflow-hidden group">
+                <div class="absolute top-4 right-4 text-4xl opacity-10 group-hover:opacity-20 transition-opacity">🦇</div>
+                <span class="text-xs font-bold tracking-widest text-toolsafety uppercase">The Dark Knight of the Workbench</span>
+                <h3 class="text-2xl font-extrabold mt-2 mb-4 text-slate-100">Uncle Bat Dad</h3>
+                <p class="text-slate-400 mb-6 leading-relaxed">
+                    Brooding, intense, and heavily relies on expensive, over-engineered gadgets. Will spend 45 minutes lecturing a car thief about the importance of rotating their tires before handing them over to the authorities.
+                </p>
+                <div class="border-t border-slate-800/80 pt-4 text-sm space-y-2">
+                    <div><strong class="text-slate-300">Preferred Tool:</strong> Heavy-duty impact drivers & custom LiFePO4 battery upgrades.</div>
+                    <div><strong class="text-slate-300">Signature Catchphrase:</strong> <em>"I am the night. Also, who touched the thermostat? We're not heating the neighborhood!"</em></div>
+                </div>
+            </div>
+
+            <!-- Uncle Spider Dad -->
+            <div class="bg-slate-900/50 border border-slate-800 hover:border-slate-700 rounded-2xl p-8 transition-all relative overflow-hidden group">
+                <div class="absolute top-4 right-4 text-4xl opacity-10 group-hover:opacity-20 transition-opacity">🕷️</div>
+                <span class="text-xs font-bold tracking-widest text-spiderred uppercase">The Friendly Neighborhood Handyman</span>
+                <h3 class="text-2xl font-extrabold mt-2 mb-4 text-slate-100">Uncle Spider Dad</h3>
+                <p class="text-slate-400 mb-6 leading-relaxed">
+                    High energy, constantly cracking terrible puns, and webs up bad guys using an organic adhesive compound he cooked up in a five-gallon bucket. Consistently forgets to wear a belt, resulting in classic plumber's gap.
+                </p>
+                <div class="border-t border-slate-800/80 pt-4 text-sm space-y-2">
+                    <div><strong class="text-slate-300">Preferred Tool:</strong> Electrical tape, precision soldering irons, and WD-40.</div>
+                    <div><strong class="text-slate-300">Signature Catchphrase:</strong> <em>"With great power comes... wait, did anybody remember to unplug the leaf blower?"</em></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Dad-Diagnostic Tool -->
+    <section id="diagnostic" class="py-16 bg-slate-900 border-y border-slate-800 px-4">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-3xl font-extrabold mb-4">The Auto-Uncle Diagnostic Engine</h2>
+            <p class="text-slate-400 mb-8 max-w-lg mx-auto">
+                Got a problem? Select your issue below, and our advanced mainframe (a Raspberry Pi running on a lawnmower battery) will give you immediate, highly professional advice.
+            </p>
+
+            <div class="bg-slate-950 p-6 md:p-8 rounded-2xl border border-slate-800 shadow-2xl text-left">
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Select Your Problem:</label>
+                <select id="problemSelect" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 text-slate-200 focus:outline-none focus:ring-2 focus:ring-toolsafety mb-6">
+                    <option value="lawnmower">My lawnmower makes a weird sputtering noise and won't throw grass</option>
+                    <option value="mugger">A local supervillain/neighborhood kid is loitering too close to my mailbox</option>
+                    <option value="battery">My four-wheeler battery died after sitting in the Ohio snow all winter</option>
+                    <option value="drill">My cordless drill starts smoking whenever I try to drive a 3-inch screw</option>
+                </select>
+
+                <button onclick="getDiagnostic()" class="w-full py-3 bg-gradient-to-r from-toolsafety to-spiderred hover:opacity-90 text-white font-extrabold rounded-lg transition-all tracking-wider uppercase text-sm">
+                    Generate Diagnostic Advice
+                </button>
+
+                <!-- Result Box (Hidden by default) -->
+                <div id="diagnosticResult" class="hidden mt-6 p-4 bg-slate-900 border-l-4 border-toolsafety rounded-r-lg">
+                    <h4 class="font-bold text-slate-200 mb-1" id="resultTitle">Uncle Advice:</h4>
+                    <p class="text-sm text-slate-400 italic" id="resultText"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Barter Matrix -->
+    <section id="services" class="py-20 max-w-6xl mx-auto px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-extrabold mb-4">Our Service Catalog</h2>
+            <p class="text-slate-400">We do not accept cash. We operate strictly on <strong>iced coffee, cold cuts, and premium ratchets</strong>.</p>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-slate-800 bg-slate-905">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-slate-900 text-xs font-bold uppercase tracking-wider text-slate-400 border-b border-slate-800">
+                        <th class="p-4">The Challenge</th>
+                        <th class="p-4 text-toolsafety">Uncle Bat Dad's Solution</th>
+                        <th class="p-4 text-spiderred">Uncle Spider Dad's Solution</th>
+                    </tr>
+                </thead>
+                <tbody class="text-sm text-slate-300 divide-y divide-slate-900">
+                    <tr>
+                        <td class="p-4 font-semibold text-slate-200">The vehicle won't crank.</td>
+                        <td class="p-4">Strips it down to the frame, installs a high-capacity LiFePO4 battery, and re-taps the threads.</td>
+                        <td class="p-4">Webs the starter solenoid closed, kicks the rear tire once, and proclaims, "That'll hold."</td>
+                    </tr>
+                    <tr>
+                        <td class="p-4 font-semibold text-slate-200">Rogue super-scientists.</td>
+                        <td class="p-4">Deploys a custom tactical urban buggy to crush their elaborate doomsday apparatus.</td>
+                        <td class="p-4">Swings in, steals their extension cord to run his string trimmer, leaving them completely powerless.</td>
+                    </tr>
+                    <tr>
+                        <td class="p-4 font-semibold text-slate-200">Smoky power tools.</td>
+                        <td class="p-4">Orders the exact replacement brushless armature and organizes your garage by screw thread.</td>
+                        <td class="p-4">Wraps the housing entirely in electrical tape. "She's got at least two more seasons in her."</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Contact Ticket -->
+    <section id="contact" class="py-20 bg-slate-950 border-t border-slate-900 px-4">
+        <div class="max-w-xl mx-auto">
+            <div class="text-center mb-8">
+                <span class="text-3xl">🚨</span>
+                <h2 class="text-3xl font-extrabold mt-2 mb-2">Request Uncle Dispatch</h2>
+                <p class="text-slate-400 text-sm">Got a criminal infestation or a stripped bolt? Submit your case file below.</p>
+            </div>
+
+            <form onsubmit="event.preventDefault(); alert('Ticket received! If you hear a distant garage door opener, we are on our way.');" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">Your Name (or Superhero Alias)</label>
+                    <input type="text" required class="w-full bg-slate-900 border border-slate-800 rounded-lg p-3 text-slate-200 focus:outline-none focus:border-toolsafety" placeholder="e.g., Brenda from down the street">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">Nature of Emergency</label>
+                    <select class="w-full bg-slate-900 border border-slate-800 rounded-lg p-3 text-slate-200 focus:outline-none focus:border-toolsafety">
+                        <option>My hedge trimmer is jammed and making a high-pitched whining sound</option>
+                        <option>A masked villain is threatening local infrastructure</option>
+                        <option>Both (Highly recommended, counts as a single service call)</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">Payment Offered (Must Select One)</label>
+                    <div class="grid grid-cols-3 gap-2">
+                        <label class="bg-slate-900 border border-slate-800 p-3 rounded-lg text-center block cursor-pointer hover:border-toolsafety">
+                            <input type="radio" name="payment" class="sr-only" checked>
+                            <div class="text-lg">☕</div>
+                            <div class="text-xs mt-1 text-slate-400">Iced Coffee</div>
+                        </label>
+                        <label class="bg-slate-900 border border-slate-800 p-3 rounded-lg text-center block cursor-pointer hover:border-toolsafety">
+                            <input type="radio" name="payment" class="sr-only">
+                            <div class="text-lg">🥪</div>
+                            <div class="text-xs mt-1 text-slate-400">Cold Cuts</div>
+                        </label>
+                        <label class="bg-slate-900 border border-slate-800 p-3 rounded-lg text-center block cursor-pointer hover:border-toolsafety">
+                            <input type="radio" name="payment" class="sr-only">
+                            <div class="text-lg">🔧</div>
+                            <div class="text-xs mt-1 text-slate-400">10mm Socket</div>
+                        </label>
+                    </div>
+                </div>
+                <button type="submit" class="w-full py-3 bg-slate-100 hover:bg-white text-slate-950 font-extrabold rounded-lg transition-all tracking-wider uppercase text-sm">
+                    File Emergency Dispatch Ticket
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-900 bg-slate-950 py-8 text-center text-xs text-slate-500">
+        <div class="max-w-6xl mx-auto px-4">
+            <p class="mb-2">&copy; 2026 Uncles of Justice. All rights reserved.</p>
+            <p>Proudly hosted at <a href="https://scottwpreston.com" class="hover:text-toolsafety underline">scottwpreston.com</a> • Made with coffee and WD-40.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Script -->
+    <script>
+        const diagnostics = {
+            lawnmower: {
+                title: "Diagnosis: The Lawn Vigilante Special",
+                text: "Uncle Bat Dad wants to reconstruct the air filter block out of carbon-fiber plating, but Uncle Spider Dad already sprayed starter fluid into the intake and cleared the carburetor with a paperclip. Run it till it smokes."
+            },
+            mugger: {
+                title: "Diagnosis: Perimeter Breach",
+                text: "Uncle Bat Dad recommends sitting on your roof under a tarp for 14 hours to establish dominant tactical positioning. Uncle Spider Dad recommends setting a trap using a motion-activated lawn sprinkler and a bucket of old bolts."
+            },
+            battery: {
+                title: "Diagnosis: The Frozen Cell Dilemma",
+                text: "Uncle Bat Dad sighs deeply because you didn't bring your batteries inside before the harsh Ohio winter hit. He suggests an immediate upgrade to a heavy-duty LiFePO4 setup. Spider Dad thinks if we daisy-chain three old extension cords to a car battery, it'll spark right back to life."
+            },
+            drill: {
+                title: "Diagnosis: Motor Meltdown",
+                text: "You are pushing it too hard, buddy! Uncle Bat Dad recommends backing off and using a pilot hole before driving heavy screws. Uncle Spider Dad recommends wearing heavy leather gloves, applying a generous wrap of electrical tape to the venting slots, and pressing on."
+            }
+        };
+
+        function getDiagnostic() {
+            const select = document.getElementById('problemSelect');
+            const resultBox = document.getElementById('diagnosticResult');
+            const title = document.getElementById('resultTitle');
+            const text = document.getElementById('resultText');
+
+            const selectedValue = select.value;
+            const data = diagnostics[selectedValue];
+
+            if (data) {
+                title.innerText = data.title;
+                text.innerText = data.text;
+                resultBox.classList.remove('hidden');
+                resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+        }
+    </script>
+</body>
+</html>
